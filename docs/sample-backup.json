@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-14T00:00:00.000Z",
+  "profile": {
+    "name": "Alex Rivera",
+    "jobTitle": "Full-Stack Engineer & Product Builder",
+    "location": "Portland, OR, USA",
+    "summary": "Full-stack engineer with 8 years of experience building web applications from concept to production. Comfortable across the entire stack, from React front-ends to Node.js APIs and PostgreSQL databases. Passionate about developer experience, design systems, and building tools that make teams more productive.",
+    "experience": [
+      {
+        "company": "Stackline",
+        "role": "Senior Front-End Engineer",
+        "startMonth": "March",
+        "startYear": "2022",
+        "endMonth": "February",
+        "endYear": "2026",
+        "description": "Led front-end architecture for an analytics platform serving 200+ enterprise clients. Built and maintained a shared component library used by 4 product teams. Reduced bundle size by 35% through code splitting and lazy loading. Mentored 3 junior developers and led weekly architecture reviews."
+      },
+      {
+        "company": "Stackline",
+        "role": "Front-End Engineer",
+        "startMonth": "June",
+        "startYear": "2020",
+        "endMonth": "March",
+        "endYear": "2022",
+        "description": "Shipped 12 major features including a real-time dashboard, custom report builder, and data export pipeline. Introduced TypeScript to the codebase and migrated 60% of components."
+      },
+      {
+        "company": "Brightwheel",
+        "role": "Software Engineer",
+        "startMonth": "August",
+        "startYear": "2018",
+        "endMonth": "May",
+        "endYear": "2020",
+        "description": "Full-stack development on a childcare management platform. Built parent communication features serving 50K+ daily active users. Implemented real-time notifications using WebSockets."
+      }
+    ],
+    "skills": [
+      "JavaScript", "TypeScript", "React", "Next.js", "Node.js",
+      "PostgreSQL", "GraphQL", "REST APIs", "Tailwind CSS",
+      "Design Systems", "Git", "CI/CD", "Docker",
+      "Agile/Scrum", "Accessibility (WCAG)"
+    ],
+    "clients": [],
+    "education": [
+      {
+        "program": "B.S. Computer Science",
+        "institution": "Oregon State University",
+        "startMonth": "September",
+        "startYear": "2012",
+        "endMonth": "June",
+        "endYear": "2016"
+      },
+      {
+        "program": "AWS Certified Developer - Associate",
+        "institution": "Amazon Web Services",
+        "startMonth": "",
+        "startYear": "2021",
+        "endMonth": "",
+        "endYear": ""
+      }
+    ],
+    "coverLetterTemplates": [
+      {
+        "role": "Senior Front-End Engineer",
+        "content": "I'm writing to express my interest in the Senior Front-End Engineer position at [COMPANY NAME]. With 8 years of experience building production web applications and leading front-end architecture at a high-growth SaaS company, I bring both technical depth and team leadership skills.\n\nAt Stackline, I led the front-end architecture for an analytics platform serving 200+ enterprise clients. I built and maintained a shared component library used across 4 product teams, introduced TypeScript to the codebase, and reduced bundle size by 35%.\n\nI'd welcome the chance to discuss how my experience can contribute to [COMPANY NAME]'s engineering goals. Thank you for your consideration."
+      },
+      {
+        "role": "Full-Stack Engineer",
+        "content": "I'm writing to express my interest in the Full-Stack Engineer position at [COMPANY NAME]. I bring 8 years of experience building web applications across the entire stack, from React front-ends to Node.js APIs and PostgreSQL databases.\n\nMost recently at Stackline, I shipped 12 major features including real-time dashboards and data export pipelines while also leading front-end architecture decisions. At Brightwheel, I built features serving 50K+ daily active users with real-time WebSocket notifications.\n\nI'd welcome the opportunity to discuss how my full-stack experience can contribute to [COMPANY NAME]. Thank you for your consideration."
+      }
+    ],
+    "links": [
+      { "type": "email", "label": "Email", "value": "alex@example.com" },
+      { "type": "url", "label": "Portfolio", "value": "https://alexrivera.dev" },
+      { "type": "url", "label": "GitHub", "value": "https://github.com/alexrivera" },
+      { "type": "url", "label": "LinkedIn", "value": "https://linkedin.com/in/alexrivera" }
+    ],
+    "searchDefaults": {
+      "targetRoles": ["Senior Front-End Engineer", "Full-Stack Engineer", "Staff Engineer"],
+      "workType": ["Remote", "Hybrid"],
+      "expLevel": ["Senior", "Lead/Manager"],
+      "salaryRange": "$150K+",
+      "datePosted": "Past week"
+    }
+  },
+  "savedJobs": [
+    {
+      "title": "Senior Front-End Engineer",
+      "company": "Notion",
+      "score": 85,
+      "date": "3/14/2026",
+      "status": "Interested",
+      "jobPosting": "We're looking for a Senior Front-End Engineer to join our Editor team. You'll work on the core editing experience used by millions of people daily.\n\nRequirements:\n- 5+ years of front-end development experience\n- Expert-level React and TypeScript\n- Experience with complex state management\n- Strong eye for UI/UX details\n- Experience building rich text editors or complex interactive UIs is a plus\n\nLocation: Remote (US)\nSalary: $180K-$240K",
+      "analysis": {
+        "details": "Title: Senior Front-End Engineer\nCompany: Notion\nLocation: Remote (US)\nType: Remote\nSalary: $180K-$240K",
+        "strengths": "Strong React/TypeScript expertise with 6+ years of hands-on experience\nComponent library development directly relevant to editor team work\nDesign systems background aligns with Notion's UI-focused culture\nPerformance optimization experience (35% bundle size reduction)",
+        "gaps": "No specific rich text editor experience mentioned\nNo experience at companies of Notion's scale (millions of DAU)",
+        "raw": "Match analysis for Notion Senior Front-End Engineer role..."
+      },
+      "analysisTimestamp": "2026-03-14T10:00:00.000Z"
+    }
+  ]
+}
